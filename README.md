@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m Sasindu 👋👨‍💻<br>I’m a Computer Science student who enjoys exploring different tech stacks and improving my QA skills. I like building things, testing them 🧪, and learning how to make them better.<br><br>🎓 University of Westminster<br><br>⚙️ Exploring multiple stacks<br><br>🧭 Leveling up my QA skills<br><br>🔧 Working on projects to keep learning<br><br>🤝 I’m always open to collaborating, sharing ideas, or connecting with others in tech
+Hi, I’m Sasindu 👋👨‍💻<br>I’m a Computer Science student who enjoys exploring different tech stacks and improving my tch skills. I like building things, testing them 🧪, and learning how to make them better.<br><br>🎓 University of Westminster<br><br>⚙️ Exploring multiple stacks<br><br>🧭 Leveling up my QA skills<br><br>🔧 Working on projects to keep learning<br><br>🤝 I’m always open to collaborating, sharing ideas, or connecting with others in tech
 
 
 ## 🌐 Socials:
